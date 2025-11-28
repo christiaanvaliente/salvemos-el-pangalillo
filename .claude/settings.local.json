@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pip install:*)",
+      "Bash(dir /b:*)",
+      "Bash(mkdir:*)",
+      "Bash(npm init:*)",
+      "Bash(node -e \"const { execSync } = require(''child_process''); try { console.log(execSync(''psql -h aws-0-us-west-2.pooler.supabase.com -p 6543 -U postgres.rktsbfgqtxmnyhoydyvk -d postgres -c \"\"\\d visitas\"\"'', { encoding: ''utf-8'', env: { ...process.env, PGPASSWORD: ''vZT8mn4dK7mR3cR4'' } })); } catch(e) { console.log(e.stdout || e.message); }\")",
+      "Bash(curl:*)",
+      "Bash(timeout 10 bash:*)",
+      "Bash(node -e \"const { execSync } = require(''child_process''); try { console.log(execSync(''psql -h aws-0-us-west-2.pooler.supabase.com -p 6543 -U postgres.rktsbfgqtxmnyhoydyvk -d postgres -c \"\"SELECT id, scientific_name, latitude, longitude, observed_on FROM biodiversidad ORDER BY created_at LIMIT 10\"\"'', { encoding: ''utf-8'', env: { ...process.env, PGPASSWORD: ''vZT8mn4dK7mR3cR4'' } })); } catch(e) { console.log(e.stdout || e.message); }\")",
+      "Bash(npm install:*)",
+      "Bash(npx ts-node:*)",
+      "Bash(node -e \"const { execSync } = require(''child_process''); try { console.log(execSync(''psql -h aws-0-us-west-2.pooler.supabase.com -p 6543 -U postgres.rktsbfgqtxmnyhoydyvk -d postgres -c \"\"SELECT scientific_name, categoria, fuente FROM estado_conservacion LIMIT 10\"\"'', { encoding: ''utf-8'', env: { ...process.env, PGPASSWORD: ''vZT8mn4dK7mR3cR4'' } })); } catch(e) { console.log(e.stdout || e.message); }\")",
+      "Bash(node -e \"const { execSync } = require(''child_process''); try { console.log(execSync(''psql -h aws-0-us-west-2.pooler.supabase.com -p 6543 -U postgres.rktsbfgqtxmnyhoydyvk -d postgres -c \"\"SELECT scientific_name, tipo_origen, descripcion FROM origen_especie LIMIT 10\"\"'', { encoding: ''utf-8'', env: { ...process.env, PGPASSWORD: ''vZT8mn4dK7mR3cR4'' } })); } catch(e) { console.log(e.stdout || e.message); }\")",
+      "Bash(npm run start:dev:*)",
+      "Bash(findstr:*)",
+      "Bash(dir:*)",
+      "Bash(jobs -l)",
+      "Bash(npm run dev:*)",
+      "Bash(npm audit fix:*)",
+      "Bash(npm update:*)",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(node -e \"const { execSync } = require(''child_process''); try { console.log(execSync(''psql -h aws-0-us-west-2.pooler.supabase.com -p 6543 -U postgres.rktsbfgqtxmnyhoydyvk -d postgres -c \"\"\\dt\"\"'', { encoding: ''utf-8'', env: { ...process.env, PGPASSWORD: ''vZT8mn4dK7mR3cR4'' } })); } catch(e) { console.log(e.stdout || e.message); }\")",
+      "Bash(node check-tables.js:*)",
+      "Bash(find:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
