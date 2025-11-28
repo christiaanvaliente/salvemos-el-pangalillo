@@ -27,7 +27,8 @@
       "Bash(node check-tables.js:*)",
       "Bash(find:*)",
       "Bash(git config:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Proyecto Cerro Pangalillo\n\n- Backend completo con NestJS (biodiversidad, microclimas, visitas, contenido, rutas)\n- Frontend React con TypeScript, Vite y TailwindCSS\n- Base de datos PostgreSQL con PostGIS\n- Integración con iNaturalist API\n- Sistema de gestión de visitas (SGV) con GDPR\n- Documentación completa\n- Configuración de finales de línea con .gitattributes\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
     ],
     "deny": [],
     "ask": []
